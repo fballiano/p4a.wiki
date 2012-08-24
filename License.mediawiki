@@ -1,0 +1,8 @@
+== Current release ==
+
+P4A >= 3.2 is available under [http://www.gnu.org/licenses/lgpl.html LGPL3]
+
+== Past releases ==
+
+* P4A 3.0 is available under [http://www.fsf.org/licensing/licenses/agpl-3.0.html AGPL 3]
+* P4A 1.0, 2.0 and 2.2 are available under [http://www.gnu.org/licenses/gpl-2.0.html GPL 2]
