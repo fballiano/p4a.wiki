@@ -6,13 +6,13 @@ Issues in alphabetical order:
 
 In P4A 2 objects constructor method had the same name of the class itself (that was the PHP4 way), in P4A 3 all constructors are named ''__construct'' (this is the PHP5 way) so:
 
-<php>
+<pre>
 // p4a2 calling p4a constructor
 parent::p4a();
 
 // now must be converted to
 parent::__construct();
-</php>
+</pre>
 
 == Currencies ==
 
