@@ -33,21 +33,21 @@ This method was removed in P4A 3, replace your ''setTitle()'' calls with ''setLa
 == P4A_Db_Source::setFields() ==
 
 You cannot use the ''table.column'' syntax anymore, the ''P4A_Db_Source::setFields()'' now only accepts columns from the main table and not from the joined ones, thus the syntax become:
-<php>
+<pre>
 $db_source->setFields(
 	array(
 		"column1" => "alias1",
 		"column2" => "alias2"
 	)
 );
-</php>
+</pre>
 
 == P4A_Db_Source::addJoin() ==
 
 The old ''P4A_Db_Source::addJoin()'' syntax is changed (eg: having ''schema.table'' in the ''table'' param won't work anymore), the new syntax is ''P4A_Db_Source::addJoin($table, $clausole, $fields = '*', $schema = null)''.
 
 A sample code is:
-<php>
+<pre>
 $db_source->addJoin(
 	"table2", // the joined table
 	"table2.column1 = table2.column2", // matching clausole
@@ -57,7 +57,7 @@ $db_source->addJoin(
 	),
 	"schema1" // if you have a schema
 );
-</php>
+</pre>
 
 == P4A_Db_Source::addOrder() ==
 
@@ -74,63 +74,15 @@ This method was removed in P4A 3, replace your ''setTitle()'' calls with ''setLa
 == P4A_Menu's accesskey ==
 
 In P4A 2 you could write:
-<php>
+<pre>
 $this->menu->addItem("products", "P&roducts");
 </php>
 using the ''&'' symbol to identify the accesskey. This feature was removed in P4A 3 thus you'll have to use
 <php>
 $this->menu->addItem("products")
 	->setAccessKey("r");
-</php>
+</pre>
 
 == products_catalogue sample application ==
 
 If you want to try the new P4A ''products_catalogue'' sample application while you have installed it with an old release, please be sure to '''drop the old database and recreate it from the new SQL dump''' file bundled with the P4A package. This operation is due because the application changed a lot, adding more samples of P4A usage.
-
-* [http://wemelt.com/sepeda-motor-injeksi-irit-harga-terbaik-cuma-honda/ Sepeda Motor Injeksi Irit Harga Terbaik Cuma Honda] 
-* [http://wemelt.com/kata-kata-mutiara/ Kata Mutiara] 
-* [http://wemelt.com/cute-love-quotes/ Cute Love Quotes] 
-* [http://wemelt.com/harga-tiket-pesawat-lion-air/ Lion Air] 
-* [http://wemelt.com/komik-naruto/ Komik Naruto] 
-* [http://wemelt.com/kata-mutiara-untuk-sahabat/ Kata Mutiara Persahabatan] 
-* [http://wemelt.com/kata-mutiara-cinta/ Kata Bijak Cinta]
-
-== The Limitations of Positive Thinking ==
-
-Positive thinking is so firmly enshrined in our culture that knocking it is a little like attacking motherhood or apple pie. Many persons swear by positive thinking and quite a few have been helped by it. Nevertheless, it is not a very effective tool and can be downright harmful in some cases. There are much better ways to get the benefits that positive thinking allegedly provides.
-
- [[http://goodvillenews.com/The-Limitations-of-Positive-Thinking-m3ZrTe.html The Limitations of Positive Thinking]]
-
-[[http://goodvillenews.com/wk.html goodville news]]
-
-== NASA Announces Undersea Exploration Mission ==
-
-An international team of aquanauts will travel again to the bottom of the Atlantic Ocean to simulate a visit to an asteroid in the 16th expedition of NASA Extreme Environment Mission Operations (NEEMO).
-
- [[http://goodvillenews.com/NASA-Announces-Undersea-Exploration-Mission-9Shwm3.html NASA Announces Undersea Exploration Mission]]
-
-[[http://goodvillenews.com/wk.html goodville news]]
-
-== A Young Girl with a Big Heart and an Old Man with a Lot of Flowers ==
-
-When I was very young (about ten or eleven years old), I heard that our neighbor, a retired physician, had lost his wife after a long illness. He was such a dear soul, and he had the most spectacular gardens in his backyard. The whole neighborhood could see his glorious flowers from the street. The backyard was a profusion of daisies and roses, snapdragons and lilies, hyacinths and columbines. I used to think there wasnt a flower in the world that he didnt grow.
-
- [[http://goodvillenews.com/A-Young-Girl-with-a-Big-Heart-and-an-Old-Man-with-a-Lot-of-F-lg9.html A Young Girl with a Big Heart and an Old Man with a Lot of Flowers]]
-
-[[http://goodvillenews.com/wk.html goodville news]]
-
-== Why Have Good When You Can Have Better? ==
-
-As I look back on my life, I realize that every time I thought I was being rejected from something good, I was actually being re-directed to something better. Steve Maraboli
-
- [[http://goodvillenews.com/Why-Have-Good-When-You-Can-Have-Better-PdMtIo.html Why Have Good When You Can Have Better?]]
-
-[[http://goodvillenews.com/wk.html goodville news]]
-
-== Paths Are Made By Walking ==
-
-2012s Baccalaureate speaker at the University of Pennsylvania was an unconventional choice for an Ivy League school. To address their newly-minted graduates, aspiring to dazzling careers, they picked a man who has never in his adult life, applied for a job. A man who hasnt worked for pay in nearly a decade, and whose self-stated mission is simply "to bring smiles to the world and stillness to my heart". 
-
- [[http://goodvillenews.com/Paths-Are-Made-By-Walking-CMdEh4.html Paths Are Made By Walking]]
-
-[[http://goodvillenews.com/wk.html goodville news]]
