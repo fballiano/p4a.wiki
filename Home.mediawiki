@@ -1,3 +1,5 @@
+= Welcome to P4A - PHP For Applications =
+
 P4A (PHP For Applications) is probably the best PHP5 RAD and object oriented PHP framework for building event-driven stateful web applications. It is based on [http://framework.zend.com Zend Framework] and features tableless HTML, multiple databases, accesskey support, auto data type recognition, transparent [http://en.wikipedia.org/wiki/AJAX AJAX], UTF-8, i18n/l10n.
 
 == A simple description ==
