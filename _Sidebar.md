@@ -1,4 +1,4 @@
-[[Home page|Home page]]
+**[[Home page|Home page]]**
 
 General:
 * [Download P4A](https://sourceforge.net/projects/p4a/files/p4a/)
