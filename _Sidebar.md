@@ -8,9 +8,9 @@ General:
 Documentation:
 * [API reference]
 * [Class tree]
-* [FAQ](FAQ)
-* [Manual](Manual)
-* [Migrate to P4A3](Migrate to P4A3)
+* [[FAQ|FAQ]]
+* [[Manual|Manual]]
+* [[Migrate to P4A3|Migrate to P4A3]]
 * [Video tutorials]
 
 Theme customizations:
