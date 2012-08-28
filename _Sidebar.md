@@ -18,3 +18,9 @@ Theme customizations:
 * [[Icons packs|Icons packs]]
 
 Contribs:
+* [[Base application|Base application]]
+* [[BIRT integration|BIRT integration]]
+* [[Calendar widget|Calendar widget]]
+* [[Chart widget|Chart widget]]
+* [[Google maps|Google maps]]
+* [[PDF embed|PDF embed]]
