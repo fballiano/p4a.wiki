@@ -26,7 +26,7 @@ The regression method are based in an [[article|http://www.mariospada.net/2008/0
 
 ## Download
 
-* [http://p4a.sourceforge.net/chart_widget.zip Chart widget for P4A 3] By Blas Lopez. Includes html documentacion about widget methods and demo application.
+* [[Chart widget for P4A 3|http://p4a.sourceforge.net/chart_widget.zip]] By Blas Lopez. Includes html documentacion about widget methods and demo application.
 
 ## License warning
 
