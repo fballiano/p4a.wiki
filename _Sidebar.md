@@ -1,4 +1,4 @@
-[Home page](https://github.com/fballiano/p4a/wiki)
+[[Home page|Home page]]
 
 General:
 * [Download P4A](https://sourceforge.net/projects/p4a/files/p4a/)
@@ -6,12 +6,12 @@ General:
 * [Who uses P4A](Who uses P4A)
 
 Documentation:
-* [API reference]
-* [Class tree]
+* [API reference|http://p4a.sourceforge.net/code-reference]
+* [Class tree|http://p4a.sourceforge.net/code-reference/classtrees_p4a.html]
 * [[FAQ|FAQ]]
 * [[Manual|Manual]]
 * [[Migrate to P4A3|Migrate to P4A3]]
-* [Video tutorials]
+* [Video tutorials|http://p4a.sourceforge.net/tv]
 
 Theme customizations:
 
