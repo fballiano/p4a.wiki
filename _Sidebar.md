@@ -14,5 +14,7 @@ Documentation:
 * [[Video tutorials|http://p4a.sourceforge.net/tv]]
 
 Theme customizations:
+* [[Color schemas|Color schemas]]
+* [[Icons packs|Icons packs]]
 
 Contribs:
