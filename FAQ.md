@@ -14,7 +14,7 @@ you get up and running faster:
 * Get [[Firefox Web Developer toolbar|http://chrispederick.com/work/webdeveloper]] so you can quickly remove session cookies.
 * Participate in the forum!
 
-Due to the fact that P4A 3 makes an heavy usage of AJAX technologies, it could be difficult to debug applications while developing, this happens because if you do some syntax errors in your PHP files the AJAX call will be broken and P4A cannot detect that situation. To avoid this, during development, you can [[#How_to_disable_AJAX|disable AJAX completely]], so errors will be shown on screen. You'll obviously enable AJAX to deploy applications to your customers.
+Due to the fact that P4A 3 makes an heavy usage of AJAX technologies, it could be difficult to debug applications while developing, this happens because if you do some syntax errors in your PHP files the AJAX call will be broken and P4A cannot detect that situation. To avoid this, during development, you can disable AJAX completely (see the FAQ in this page), so errors will be shown on screen. You'll obviously enable AJAX to deploy applications to your customers.
 
 * [[Image Masking|http://www.imagemaskingservices.com]]
 * [[Photo Retouching|http://www.outsourceinfotech.ca]]
@@ -41,7 +41,7 @@ put this line
 ```php
 define("P4A_AJAX_ENABLED", false);
 ```
-in your application's ''index.php'' file
+in your application's _index.php_ file
 
 # How to handle Radio button (or combo box) values using Array Source
 
@@ -65,9 +65,9 @@ $field
 ## How to integrate PEAR packages or 3rd party PHP software
 
 P4A has "libraries" concept, you have 3 levels of "libraries" in P4A:
-* system libraries (private): ''p4a_installation_dir/p4a/libraries''
-* framework wide libraries: ''p4a_installation_dir/libraries''
-* project wide libraries: ''project_dir/libraries''
+* system libraries (private): _p4a_installation_dir/p4a/libraries_
+* framework wide libraries: _p4a_installation_dir/libraries_
+* project wide libraries: _project_dir/libraries_
 
 You should not touch system libraries, extract your package and copy files in the chosen libraries directory. After that you could simply do a <php>require 'filename.php';</php> and all libraries dir will automatically loaded in your include path.
 
@@ -77,7 +77,7 @@ You should not touch system libraries, extract your package and copy files in th
 P4A::singleton()->masks->the_mask_you_want->the_object_you_want
 ```
 
-''the_mask_you_want'' needs to be already instanced before you access it, otherwise you'll get a PHP error.
+_the_mask_you_want_ needs to be already instanced before you access it, otherwise you'll get a PHP error.
 
 ## P4A says "This Query returned an error", how can I get more details?
 
@@ -85,7 +85,7 @@ put this line
 ```php
 define("P4A_EXTENDED_ERRORS", true);
 ```
-in your application's ''index.php'' file
+in your application's _index.php_ file
 
 ## Some useful PHP config you should include in your htaccess
 
