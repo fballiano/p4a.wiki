@@ -1,5 +1,3 @@
-## Current release
-
 P4A >= 3.2 is available under [[LGPL3|http://www.gnu.org/licenses/lgpl.html]]
 
 ## Past releases
