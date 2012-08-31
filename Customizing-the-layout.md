@@ -6,7 +6,7 @@ You can easily add your own style changes to P4A with a custom CSS file. All you
 * link the CSS file to your mask or application
 * link th CSS class to the desired widget, mask, ec...
 
-In the example below we will use the 'hello world' application that can be found in this manual and give the label of the __txt_field1__ a red, bold & uppercase look with a size of 15px.
+In the example below we will use the 'hello world' application that can be found in this manual and give the label of the txt_field1 a red, bold & uppercase look with a size of 15px.
 
 ### Create the CSS file
 
@@ -37,7 +37,7 @@ p4a::singleton()->addCss("http://localhost/p4a/applications/hello_world/my_style
 
 ### Add the CSS class to the widget
 
-Now the custom CSS file is loaded by P4A we can add the CSS class to our __txt_field1__ widget.
+Now the custom CSS file is loaded by P4A we can add the CSS class to our txt_field1 widget.
 
 ```php
 //ok let's build a basic textfield
