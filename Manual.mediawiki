@@ -30,7 +30,7 @@ This is a work-in-progress manual, feel free to contribute!
 **Columns
 **Grid table
 **Simple Edit Mask
-* [[P4A_Field|Maybe the most important widget: the field]] ''(in progress)''
+* [[Maybe the most important widget: the field]] ''(in progress)''
 * [[Validate user data]] ''(to be written)''
 * [[Menus]] ''(to be written)''
 * [[Understanding events]] ''(to be written)''
