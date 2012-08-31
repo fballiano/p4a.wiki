@@ -61,4 +61,4 @@ You can easily change the labels of all your field if you overrule the default o
 }
 ```
 
-This is possible for all P4A components, just take a look in the __screen.css.php__ file for the corresponding name.
+This is possible for all P4A components, just take a look in the screen.css.php file for the corresponding name.
