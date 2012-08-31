@@ -1,7 +1,7 @@
-== P4A's built in events ==
+## P4A's built in events
 
 Check the complete list on the [[Triggered events]] page.
 
-== Intercepting events ==
+## Intercepting events
 
-== Adding actions to widgets ==
+## Adding actions to widgets
