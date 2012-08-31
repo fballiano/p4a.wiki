@@ -1,4 +1,4 @@
-[P4A_Field|http://p4a.crealabsfoundation.org/code-reference/p4a/P4A_Field.html]] is a widget that allows users to input data. Every field has a type between:
+[[P4A_Field|http://p4a.crealabsfoundation.org/code-reference/p4a/P4A_Field.html]] is a widget that allows users to input data. Every field has a type between:
 * __text__: a single line data input
 * __date__: a single line data input for dates, values are automatically formatted respecting your locale settings. This type features a nice date picker too.
 * __checkbox__: the name is self-explanatory
