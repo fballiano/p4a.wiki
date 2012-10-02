@@ -23,4 +23,5 @@ Contribs:
 * [[Calendar widget|Calendar widget]]
 * [[Chart widget|Chart widget]]
 * [[Google maps|Google maps]]
+* [[jqlot|https://github.com/croaker000/p4a_jqplot]]
 * [[PDF embed|PDF embed]]
