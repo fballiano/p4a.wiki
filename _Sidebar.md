@@ -24,5 +24,6 @@ Contribs:
 * [[Calendar widget|Calendar widget]]
 * [[Chart widget|Chart widget]]
 * [[Google maps|Google maps]]
+* [[Option group|https://github.com/dcarreroc/P4AOptionGroup]]
 * [[jqlot|https://github.com/croaker000/p4a_jqplot]]
-* [[PDF embed|PDF embed]]
+* [[PDF embed|https://github.com/dcarreroc/p4apdfembed]]
