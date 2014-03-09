@@ -100,26 +100,6 @@ $this->myTable->cols->delete
 // add an interceptor to check if the onClick check returned true. If so, use "deleteRow()" on table
 $this->myTable->data->intercept($this->myTable->cols->delete,'afterClick','deleteRow');
 ```
-
-## Action columns
-Actions columns are columns not displaying any "table data" but showing a link that you can use to trigger actions like deleting the clicked row or opening another mask or downloading a file or whatever.
-
-To use action columns you've to add them to the table and then intercept the afterclick (the onclick event will move the table pointer to the clicked row, so you'll have to intercept the afterclick to get the correct pointer to the clicked row) event on that column, like shown in the next sample:
-
-```php
-$this->myTable->addActionCol("dosomething");
-$this->myTable->cols->dosomething->implement("afterclick", $this, "dosomethingMethod");
-```
-
-and then the interceptor method
-```php
-public function dosomethingMethod()
-{
-    $id = $this->fields->mypk->getNormalizedNewValue();
-    // do something with the id or whatever
-}
-```
-
 ## Grid table
 Coming with P4A 3.2, the _p4a_grid_ table was added. This widget allows you to edit the table content within each cell. Let's exchange our _p4a_table_ with a _p4a_grid_ table.
 
