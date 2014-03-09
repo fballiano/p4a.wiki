@@ -28,6 +28,7 @@ This is a work-in-progress manual, feel free to contribute!
 **Connecting table and source
 **Some configuration
 **Columns
+**Action columns
 **Grid table
 **Simple Edit Mask
 * [[Maybe the most important widget: the field]] ''(in progress)''
