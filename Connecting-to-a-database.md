@@ -90,7 +90,7 @@ class Products extends P4A_Base_Mask
 					  array('description'=>'category'))
 			->addJoin("brands", "products.brand_id = brands.brand_id",
 					  array('description'=>'brand'))
-			->addOrder("product_id")
+			->addOrder("product_id","DESC")
 			->load();
 
 		$this->setSource($this->source);
