@@ -24,7 +24,6 @@
 * [[Torino+|http://www.torinoplus.it]]
 * [[TCADF|http://www.tcadf.gob.mx]] (Tribunal de lo Contencioso Administrativo del Distrito Federal)
 * [[VRMMP|http://www.vrmmp.it]] (Virtual Reality & Multi Media Park)
-* [[Bournemouth Web Design|http://www.bybe.net]] (UK)
 
 ## Open source projects
 
