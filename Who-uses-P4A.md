@@ -33,5 +33,3 @@
 * [[Project e3g|http://www.progettoe3g.org]]
 * [[Rendy|http://www.mechanicamente.it/content/view/14/8/]]
 * [[T-project|http://sourceforge.net/projects/t-project]]
-* [[Image Masking|http://www.imagemaskingservices.com]]
-* [[Photo Retouching|http://www.outsourceinfotech.ca]]
