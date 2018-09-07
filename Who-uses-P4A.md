@@ -27,6 +27,7 @@
 
 ## Open source projects
 
+* [[TREAM|https://tream.biz/p4a/applications/tream/]] - portfolio management for external asset manager
 * [[Kasabook|http://www.kasabook.com/]]
 * [[Money Tracer|http://www.ialmsoftware.com/mt]]
 * [[Project e3g|http://www.progettoe3g.org]]
